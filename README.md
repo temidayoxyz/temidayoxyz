@@ -25,7 +25,7 @@
 
 > 🌍 Just another dev on the internet building useful things, sometimes by accident.
 
-- 🔭 I've shipped **<!--REPO_COUNT-->169<!--REPO_COUNT-->** repositories on GitHub — mostly tiny, useful experiments
+- 🔭 I've shipped **<!--REPO_COUNT-->172<!--REPO_COUNT-->** repositories on GitHub — mostly tiny, useful experiments
 - 🎨 I love crafting clean fullstack products and polished little web toys
 - 💬 Ask me about agentic engineering, and turning ideas into working products
 - ⚡ Fun fact: half of my "accidental" projects ended up being the ones that worked.
@@ -82,14 +82,14 @@
 ### ⚡ Recent Activity — live log
 
 <!--RECENT_ACTIVITY:start-->
+- 📦 Released [v1.0.2](https://github.com/temidayoxyz/skin-clinic/releases/tag/v1.0.2) in [temidayoxyz/skin-clinic](https://github.com/temidayoxyz/skin-clinic) — 1 Dec 2026
+- 🚀 Pushed to [temidayoxyz/skin-clinic](https://github.com/temidayoxyz/skin-clinic) on `main` — 30 Nov 2026
+- 🌱 Created branch `main` in [temidayoxyz/skin-clinic](https://github.com/temidayoxyz/skin-clinic) — 30 Nov 2026
+- 📦 Released [v1.0.1](https://github.com/temidayoxyz/skin-clinic/releases/tag/v1.0.1) in [temidayoxyz/skin-clinic](https://github.com/temidayoxyz/skin-clinic) — 30 Nov 2026
+- 📦 Released [v1.0.0](https://github.com/temidayoxyz/skin-clinic/releases/tag/v1.0.0) in [temidayoxyz/skin-clinic](https://github.com/temidayoxyz/skin-clinic) — 30 Nov 2026
+- 🚀 Pushed to [temidayoxyz/windocker](https://github.com/temidayoxyz/windocker) on `main` — 28 Nov 2026
 - ⭐ Starred [eigent-ai/eigent](https://github.com/eigent-ai/eigent) — 30 Nov 2026
 - 🚀 Pushed to [temidayoxyz/windocker](https://github.com/temidayoxyz/windocker) on `main` — 27 Nov 2026
-- 🚀 Pushed to [temidayoxyz/windocker](https://github.com/temidayoxyz/windocker) on `main` — 28 Nov 2026
-- 📦 Released [v1.5.1](https://github.com/temidayoxyz/windocker/releases/tag/v1.5.1) in [temidayoxyz/windocker](https://github.com/temidayoxyz/windocker) — 28 Nov 2026
-- 📦 Released [v1.5.0](https://github.com/temidayoxyz/windocker/releases/tag/v1.5.0) in [temidayoxyz/windocker](https://github.com/temidayoxyz/windocker) — 28 Nov 2026
-- 🗑️ Deleted branch `feat/opencode-cli-provider` in [temidayoxyz/MoneyPrinter](https://github.com/temidayoxyz/MoneyPrinter) — 26 Nov 2026
-- 📦 Released [v1.4.1](https://github.com/temidayoxyz/windocker/releases/tag/v1.4.1) in [temidayoxyz/windocker](https://github.com/temidayoxyz/windocker) — 28 Nov 2026
-- 🚀 Pushed to [temidayoxyz/windocker](https://github.com/temidayoxyz/windocker) on `main` — 26 Nov 2026
 <!--RECENT_ACTIVITY:end-->
 
 ---
