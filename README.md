@@ -25,7 +25,7 @@
 
 > 🌍 Just another dev on the internet building useful things, sometimes by accident.
 
-- 🔭 I've shipped **<!--REPO_COUNT-->172<!--REPO_COUNT-->** repositories on GitHub — mostly tiny, useful experiments
+- 🔭 I've shipped **<!--REPO_COUNT-->173<!--REPO_COUNT-->** repositories on GitHub — mostly tiny, useful experiments
 - 🎨 I love crafting clean fullstack products and polished little web toys
 - 💬 Ask me about agentic engineering, and turning ideas into working products
 - ⚡ Fun fact: half of my "accidental" projects ended up being the ones that worked.
@@ -82,6 +82,7 @@
 ### ⚡ Recent Activity — live log
 
 <!--RECENT_ACTIVITY:start-->
+- ⭐ Starred [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) — 9 Dec 2026
 - ⭐ Starred [BerriAI/litellm](https://github.com/BerriAI/litellm) — 9 Dec 2026
 - ⭐ Starred [e2b-dev/E2B](https://github.com/e2b-dev/E2B) — 9 Dec 2026
 - ⭐ Starred [mem0ai/mem0](https://github.com/mem0ai/mem0) — 9 Dec 2026
@@ -89,7 +90,6 @@
 - 🚀 Pushed to [temidayoxyz/screentrics](https://github.com/temidayoxyz/screentrics) on `main` — 7 Dec 2026
 - 📦 Released [v1.2.0](https://github.com/temidayoxyz/screentrics/releases/tag/v1.2.0) in [temidayoxyz/screentrics](https://github.com/temidayoxyz/screentrics) — 7 Dec 2026
 - ⭐ Starred [jutsuhq/open-source-higgsfield](https://github.com/jutsuhq/open-source-higgsfield) — 6 Dec 2026
-- ⭐ Starred [neuregex/freefield](https://github.com/neuregex/freefield) — 6 Dec 2026
 <!--RECENT_ACTIVITY:end-->
 
 ---
