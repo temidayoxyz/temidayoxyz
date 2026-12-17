@@ -25,7 +25,7 @@
 
 > 🌍 Just another dev on the internet building useful things, sometimes by accident.
 
-- 🔭 I've shipped **<!--REPO_COUNT-->175<!--REPO_COUNT-->** repositories on GitHub — mostly tiny, useful experiments
+- 🔭 I've shipped **<!--REPO_COUNT-->176<!--REPO_COUNT-->** repositories on GitHub — mostly tiny, useful experiments
 - 🎨 I love crafting clean fullstack products and polished little web toys
 - 💬 Ask me about agentic engineering, and turning ideas into working products
 - ⚡ Fun fact: half of my "accidental" projects ended up being the ones that worked.
@@ -82,14 +82,14 @@
 ### ⚡ Recent Activity — live log
 
 <!--RECENT_ACTIVITY:start-->
-- 🚀 Pushed to [temidayoxyz/fritid](https://github.com/temidayoxyz/fritid) on `main` — 14 Dec 2026
-- 🚀 Pushed to [temidayoxyz/leire](https://github.com/temidayoxyz/leire) on `main` — 14 Dec 2026
-- 🚀 Pushed to [temidayoxyz/kino](https://github.com/temidayoxyz/kino) on `main` — 14 Dec 2026
-- 🚀 Pushed to [temidayoxyz/havne](https://github.com/temidayoxyz/havne) on `main` — 14 Dec 2026
-- 🚀 Pushed to [temidayoxyz/signal](https://github.com/temidayoxyz/signal) on `main` — 14 Dec 2026
-- 🚀 Pushed to [temidayoxyz/vaxthus](https://github.com/temidayoxyz/vaxthus) on `main` — 14 Dec 2026
-- 🚀 Pushed to [temidayoxyz/nordfard](https://github.com/temidayoxyz/nordfard) on `main` — 14 Dec 2026
-- 🚀 Pushed to [temidayoxyz/halde](https://github.com/temidayoxyz/halde) on `main` — 14 Dec 2026
+- 🚀 Pushed to [temidayoxyz/openbud](https://github.com/temidayoxyz/openbud) on `main` — 15 Dec 2026
+- 🗑️ Deleted tag `v1.0.0` in [temidayoxyz/openbud](https://github.com/temidayoxyz/openbud) — 15 Dec 2026
+- 🚀 Pushed to [temidayoxyz/openbud](https://github.com/temidayoxyz/openbud) on `main` — 15 Dec 2026
+- 🗑️ Deleted branch `ecosystem-overhaul` in [temidayoxyz/deep-opencode](https://github.com/temidayoxyz/deep-opencode) — 15 Dec 2026
+- 🌱 Created branch `main` in [temidayoxyz/deep-tariff](https://github.com/temidayoxyz/deep-tariff) — 15 Dec 2026
+- 🗑️ Deleted branch `ecosystem-overhaul` in [temidayoxyz/deep-sticky-wall](https://github.com/temidayoxyz/deep-sticky-wall) — 15 Dec 2026
+- 🗑️ Deleted branch `ecosystem-overhaul` in [temidayoxyz/deep-tariff](https://github.com/temidayoxyz/deep-tariff) — 15 Dec 2026
+- 🗑️ Deleted branch `ecosystem-overhaul` in [temidayoxyz/dsh-desktop-notifier](https://github.com/temidayoxyz/dsh-desktop-notifier) — 15 Dec 2026
 <!--RECENT_ACTIVITY:end-->
 
 ---
