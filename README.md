@@ -82,6 +82,7 @@
 ### ⚡ Recent Activity — live log
 
 <!--RECENT_ACTIVITY:start-->
+- ⭐ Starred [peetzweg/opendisplay](https://github.com/peetzweg/opendisplay) — 20 Dec 2026
 - 🍴 Forked [crafter-station/Muelle](https://github.com/crafter-station/Muelle) — 17 Dec 2026
 - 🍴 Forked [Samraaj/Pocketdive](https://github.com/Samraaj/Pocketdive) — 17 Dec 2026
 - ⭐ Starred [Samraaj/Pocketdive](https://github.com/Samraaj/Pocketdive) — 17 Dec 2026
@@ -89,7 +90,6 @@
 - 🗑️ Deleted tag `v1.0.0` in [temidayoxyz/openbud](https://github.com/temidayoxyz/openbud) — 15 Dec 2026
 - 🚀 Pushed to [temidayoxyz/openbud](https://github.com/temidayoxyz/openbud) on `main` — 15 Dec 2026
 - 🗑️ Deleted branch `ecosystem-overhaul` in [temidayoxyz/deep-opencode](https://github.com/temidayoxyz/deep-opencode) — 15 Dec 2026
-- 🌱 Created branch `main` in [temidayoxyz/deep-tariff](https://github.com/temidayoxyz/deep-tariff) — 15 Dec 2026
 <!--RECENT_ACTIVITY:end-->
 
 ---
