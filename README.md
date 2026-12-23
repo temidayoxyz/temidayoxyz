@@ -25,7 +25,7 @@
 
 > 🌍 Just another dev on the internet building useful things, sometimes by accident.
 
-- 🔭 I've shipped **<!--REPO_COUNT-->178<!--REPO_COUNT-->** repositories on GitHub — mostly tiny, useful experiments
+- 🔭 I've shipped **<!--REPO_COUNT-->179<!--REPO_COUNT-->** repositories on GitHub — mostly tiny, useful experiments
 - 🎨 I love crafting clean fullstack products and polished little web toys
 - 💬 Ask me about agentic engineering, and turning ideas into working products
 - ⚡ Fun fact: half of my "accidental" projects ended up being the ones that worked.
@@ -82,14 +82,14 @@
 ### ⚡ Recent Activity — live log
 
 <!--RECENT_ACTIVITY:start-->
+- 🚀 Pushed to [temidayoxyz/winget-pkgs](https://github.com/temidayoxyz/winget-pkgs) on `Temidayoxyz.Windocker-2.0.0-bd4ffb66-2b9c-41a7-a3fa-1b349ddec316` — 23 Dec 2026
+- 💬 Commented on [issue #514978](https://github.com/microsoft/winget-pkgs/pull/514978) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs) — 23 Dec 2026
+- 🔀 Opened PR [#514978](undefined) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs) — 23 Dec 2026
+- 🍴 Forked [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs) — 23 Dec 2026
+- 📦 Released [v2.0.0](https://github.com/temidayoxyz/windocker/releases/tag/v2.0.0) in [temidayoxyz/windocker](https://github.com/temidayoxyz/windocker) — 23 Dec 2026
 - 🚀 Pushed to [temidayoxyz/windocker](https://github.com/temidayoxyz/windocker) on `main` — 22 Dec 2026
 - 🚀 Pushed to [temidayoxyz/deep-analytics](https://github.com/temidayoxyz/deep-analytics) on `main` — 22 Dec 2026
 - 🚀 Pushed to [temidayoxyz/deep-analytics](https://github.com/temidayoxyz/deep-analytics) on `main` — 22 Dec 2026
-- 🚀 Pushed to [temidayoxyz/windocker](https://github.com/temidayoxyz/windocker) on `main` — 22 Dec 2026
-- 🚀 Pushed to [temidayoxyz/windocker](https://github.com/temidayoxyz/windocker) on `main` — 22 Dec 2026
-- 🚀 Pushed to [temidayoxyz/deep-analytics](https://github.com/temidayoxyz/deep-analytics) on `main` — 22 Dec 2026
-- ⭐ Starred [peetzweg/opendisplay](https://github.com/peetzweg/opendisplay) — 20 Dec 2026
-- 🍴 Forked [crafter-station/Muelle](https://github.com/crafter-station/Muelle) — 17 Dec 2026
 <!--RECENT_ACTIVITY:end-->
 
 ---
