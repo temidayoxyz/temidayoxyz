@@ -82,7 +82,7 @@
 ### ⚡ Recent Activity — live log
 
 <!--RECENT_ACTIVITY:start-->
-- ⭐ Starred [ABurakk/paywall-expert](https://github.com/ABurakk/paywall-expert) — 24 Dec 2026
+- ⭐ Starred [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert) — 24 Dec 2026
 - 🚀 Pushed to [temidayoxyz/windocker](https://github.com/temidayoxyz/windocker) on `main` — 23 Dec 2026
 - 🍴 Forked [anak1n-twelf/rune-taskgraph](https://github.com/anak1n-twelf/rune-taskgraph) — 24 Dec 2026
 - 🍴 Forked [anak1n-twelf/rune-bots](https://github.com/anak1n-twelf/rune-bots) — 24 Dec 2026
