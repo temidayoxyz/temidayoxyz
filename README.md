@@ -82,14 +82,14 @@
 ### ⚡ Recent Activity — live log
 
 <!--RECENT_ACTIVITY:start-->
+- 🚀 Pushed to [temidayoxyz/windocker](https://github.com/temidayoxyz/windocker) on `main` — 29 Dec 2026
+- 🚀 Pushed to [temidayoxyz/windocker](https://github.com/temidayoxyz/windocker) on `main` — 29 Dec 2026
+- 🚀 Pushed to [temidayoxyz/windocker](https://github.com/temidayoxyz/windocker) on `codex/windocker-3` — 29 Dec 2026
+- 🚀 Pushed to [temidayoxyz/openbud](https://github.com/temidayoxyz/openbud) on `main` — 28 Dec 2026
+- 🚀 Pushed to [temidayoxyz/openbud](https://github.com/temidayoxyz/openbud) on `main` — 28 Dec 2026
 - 🚀 Pushed to [temidayoxyz/openbud](https://github.com/temidayoxyz/openbud) on `main` — 29 Dec 2026
 - 🚀 Pushed to [temidayoxyz/zodyark](https://github.com/temidayoxyz/zodyark) on `main` — 28 Dec 2026
 - 🚀 Pushed to [temidayoxyz/openbud](https://github.com/temidayoxyz/openbud) on `main` — 28 Dec 2026
-- 🚀 Pushed to [temidayoxyz/zodyark](https://github.com/temidayoxyz/zodyark) on `main` — 28 Dec 2026
-- 🚀 Pushed to [temidayoxyz/openbud](https://github.com/temidayoxyz/openbud) on `main` — 28 Dec 2026
-- 🚀 Pushed to [temidayoxyz/openbud](https://github.com/temidayoxyz/openbud) on `main` — 28 Dec 2026
-- 📦 Released [v2.0.0](https://github.com/temidayoxyz/zodyark/releases/tag/v2.0.0) in [temidayoxyz/zodyark](https://github.com/temidayoxyz/zodyark) — 28 Dec 2026
-- ⭐ Starred [anomalyco/models.dev](https://github.com/anomalyco/models.dev) — 28 Dec 2026
 <!--RECENT_ACTIVITY:end-->
 
 ---
