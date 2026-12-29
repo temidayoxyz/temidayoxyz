@@ -25,7 +25,7 @@
 
 > 🌍 Just another dev on the internet building useful things, sometimes by accident.
 
-- 🔭 I've shipped **<!--REPO_COUNT-->181<!--REPO_COUNT-->** repositories on GitHub — mostly tiny, useful experiments
+- 🔭 I've shipped **<!--REPO_COUNT-->182<!--REPO_COUNT-->** repositories on GitHub — mostly tiny, useful experiments
 - 🎨 I love crafting clean fullstack products and polished little web toys
 - 💬 Ask me about agentic engineering, and turning ideas into working products
 - ⚡ Fun fact: half of my "accidental" projects ended up being the ones that worked.
@@ -82,14 +82,14 @@
 ### ⚡ Recent Activity — live log
 
 <!--RECENT_ACTIVITY:start-->
+- 🚀 Pushed to [temidayoxyz/openbud](https://github.com/temidayoxyz/openbud) on `main` — 29 Dec 2026
+- 🚀 Pushed to [temidayoxyz/zodyark](https://github.com/temidayoxyz/zodyark) on `main` — 28 Dec 2026
+- 🚀 Pushed to [temidayoxyz/openbud](https://github.com/temidayoxyz/openbud) on `main` — 28 Dec 2026
+- 🚀 Pushed to [temidayoxyz/zodyark](https://github.com/temidayoxyz/zodyark) on `main` — 28 Dec 2026
+- 🚀 Pushed to [temidayoxyz/openbud](https://github.com/temidayoxyz/openbud) on `main` — 28 Dec 2026
+- 🚀 Pushed to [temidayoxyz/openbud](https://github.com/temidayoxyz/openbud) on `main` — 28 Dec 2026
 - 📦 Released [v2.0.0](https://github.com/temidayoxyz/zodyark/releases/tag/v2.0.0) in [temidayoxyz/zodyark](https://github.com/temidayoxyz/zodyark) — 28 Dec 2026
 - ⭐ Starred [anomalyco/models.dev](https://github.com/anomalyco/models.dev) — 28 Dec 2026
-- ⭐ Starred [DuskBotAI/duskbot](https://github.com/DuskBotAI/duskbot) — 28 Dec 2026
-- 💬 Commented on [issue #1403](https://github.com/harry0703/MoneyPrinterTurbo/issues/1403) in [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) — 28 Dec 2026
-- ⭐ Starred [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) — 26 Dec 2026
-- ⭐ Starred [OneUptime/oneuptime](https://github.com/OneUptime/oneuptime) — 25 Dec 2026
-- ⭐ Starred [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert) — 24 Dec 2026
-- 🚀 Pushed to [temidayoxyz/windocker](https://github.com/temidayoxyz/windocker) on `main` — 23 Dec 2026
 <!--RECENT_ACTIVITY:end-->
 
 ---
