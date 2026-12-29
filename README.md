@@ -82,6 +82,7 @@
 ### ⚡ Recent Activity — live log
 
 <!--RECENT_ACTIVITY:start-->
+- 📦 Released [v2.0.0](https://github.com/temidayoxyz/zodyark/releases/tag/v2.0.0) in [temidayoxyz/zodyark](https://github.com/temidayoxyz/zodyark) — 28 Dec 2026
 - ⭐ Starred [anomalyco/models.dev](https://github.com/anomalyco/models.dev) — 28 Dec 2026
 - ⭐ Starred [DuskBotAI/duskbot](https://github.com/DuskBotAI/duskbot) — 28 Dec 2026
 - 💬 Commented on [issue #1403](https://github.com/harry0703/MoneyPrinterTurbo/issues/1403) in [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) — 28 Dec 2026
@@ -89,7 +90,6 @@
 - ⭐ Starred [OneUptime/oneuptime](https://github.com/OneUptime/oneuptime) — 25 Dec 2026
 - ⭐ Starred [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert) — 24 Dec 2026
 - 🚀 Pushed to [temidayoxyz/windocker](https://github.com/temidayoxyz/windocker) on `main` — 23 Dec 2026
-- 🍴 Forked [anak1n-twelf/rune-taskgraph](https://github.com/anak1n-twelf/rune-taskgraph) — 24 Dec 2026
 <!--RECENT_ACTIVITY:end-->
 
 ---
